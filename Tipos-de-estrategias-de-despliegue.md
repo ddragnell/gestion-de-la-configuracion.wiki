@@ -39,6 +39,22 @@ Ejecutar entornos idénticos es caro y el mantenimiento requiere muchos recursos
 Al gestionar una versión entre dos entornos idénticos, debe supervisar de cerca ambos entornos.
 La gestión de dependencias de base de datos entre despliegues puede ser complicada.
 
+## Despliegue de Canarias
+Con una estrategia de despliegue Canary, la versión de la aplicación se produce incrementalmente en un subjuego de usuarios. Inicialmente, la nueva versión se despliega en un entorno canario sin tráfico de usuario. El pipeline de la versión DevOps puede ejecutar pruebas de validación con la nueva versión y, una vez listo, enrutar solo un subjuego de usuarios al entorno canario.
+
+Esta técnica permite al equipo DevOps evaluar la nueva versión de la aplicación con respecto al tráfico de usuario real. Pueden comparar las dos versiones de la aplicación en paralelo antes de desplegar la nueva versión en una base de usuarios más grande. También ofrece mitigación de riesgos, ya que la nueva versión solo está activada para un pequeño subconjunto de usuarios. Estos usuarios pueden volver fácilmente a la versión anterior si surgen problemas.
+
+Los despliegues canarios ofrecen estas ventajas:
+Puede probar dos versiones de aplicaciones en paralelo con usuarios reales.
+Sin tiempo de inactividad para las nuevas versiones.
+La reversión a una versión anterior es muy fácil y conlleva el menor riesgo.
+Sin embargo, debe tener en cuenta estos inconvenientes:
+La prueba y validación de una nueva versión a escala puede ser compleja.
+La recuperación de los comentarios de las pruebas de usuario en una nueva versión requiere mucho tiempo.
+
+
 
 #Bibliografía
 https://www.ibm.com/docs/es/rational-build-forge/7.1.3?topic=installation-types-deployments
+https://docs.oracle.com/es/solutions/mod-app-deploy-strategies-oci/index.html#GUID-2207DEDA-718D-4264-B851-144EBF0E57CF
+https://www.ibm.com/docs/es/storage-fusion/2.5?topic=deployment-storage-cluster-approaches
