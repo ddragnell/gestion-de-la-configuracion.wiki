@@ -11,3 +11,6 @@
 # Para ejecutar el proyecto
 ### Iniciar el Front:
 npm start
+
+### Iniciar el back:
+npm run dev
