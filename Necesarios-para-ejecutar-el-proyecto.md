@@ -8,6 +8,8 @@
 2. ESLint (ver. 2.3.2)
 
 
+Mongo DB 7.0.0
+
 
 # Para ejecutar el proyecto
 ### Iniciar el Front:
