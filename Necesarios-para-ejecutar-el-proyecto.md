@@ -1,5 +1,6 @@
 # Antes de ejecutar
 
+* Windows
 * Node.js (ver. 18.17.0 LTS)
 * Git (ver. 2.41.0)
 * Extensiones para Visual Studio:
