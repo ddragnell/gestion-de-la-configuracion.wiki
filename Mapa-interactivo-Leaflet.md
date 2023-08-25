@@ -1,4 +1,4 @@
-# Leaflet:
+# ¿Qué es?
 
 [Leaflet](https://leafletjs.com/reference.html) es una biblioteca JavaScript de código abierto que se utiliza para crear aplicaciones de mapas web. Lanzado por primera vez en 2011, es compatible con la mayoría de las plataformas móviles y de escritorio, y admite HTML5 y CSS3, siendo una biblioteca desarrollada con un enfoque en la simplicidad, la flexibilidad y el rendimiento, Leaflet permite a los desarrolladores añadir marcadores, polígonos y otras interacciones a los mapas, además de personalizar su apariencia con hojas de estilo CSS. Compatible con diversos proveedores de mapas y servicios en línea, Leaflet también admite complementos que amplían sus funcionalidades, garantizando un rendimiento óptimo en una amplia gama de dispositivos, respaldado por una documentación detallada y una comunidad activa; entre sus usuarios se encuentran FourSquare, Pinterest y Flickr.
 
