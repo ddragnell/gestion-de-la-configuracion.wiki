@@ -7,6 +7,9 @@
 # Página principal:
 ![image](https://github.com/ddragnell/gestion-de-la-configuracion/assets/45155966/a0cff6ad-b642-48e0-951f-cc294c4a94ec)
 
+# Producto:
+![image](https://github.com/ddragnell/gestion-de-la-configuracion/assets/45155966/13931917-8d88-40c5-8cd9-e90a9166d34c)
+
 # Carrito de compras:
 ![image](https://github.com/ddragnell/gestion-de-la-configuracion/assets/45155966/89fcb501-7cb3-4044-9c19-e9cb53a59838)
 
